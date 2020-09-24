@@ -1,9 +1,7 @@
-# Git Commands/Workflow 
-
 ## When beginning a new feature:
 
-> git checkout master
-> git pull
+- git checkout master
+- git pull
 
 This will ensure that you have the latest code. 
 
