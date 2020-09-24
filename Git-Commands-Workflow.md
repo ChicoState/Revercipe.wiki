@@ -18,7 +18,7 @@ Complete work for feature on this branch. Ensure that large additions are broken
 - git checkout feature/[name-of-feature-branch]
 - git merge master
 
-Get latest code from repo and merge into your feature branch. This will allow us to handle merge conflicts before we push up our code. 
+Get the latest code from the repo and merge into your feature branch. This will allow us to handle merge conflicts before we push. 
 
 ## After merge is complete
 
