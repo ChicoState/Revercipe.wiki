@@ -1,4 +1,4 @@
-## When beginning a new feature:
+## When beginning a new feature
 
 - git checkout master
 - git pull
