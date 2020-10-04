@@ -18,19 +18,29 @@ Complete work for feature on this branch. Ensure that large additions are broken
 ## When ready to push up to the repo
 
 ```
+git add -u   /* Add all modified files */
+git commit -m "Commit message"
 git checkout master
 git pull
 git checkout feature/[name-of-feature-branch]
 git merge master
 ```
 
-Get the latest code from the repo and merge into your feature branch. This will allow us to handle merge conflicts before we push. 
+Add all files and commit, then get the latest code from the repo and merge into your feature branch. This will allow us to handle merge conflicts before we push. 
 
 ## After merge is complete
 
+If there are files to commit 
+
 ```
-git add file1 file2 file3
+git add -u
 git commit -m "Commit message"
+git push --set-upstream origin feature/[name-of-feature-branch]
+```
+
+If there are no files to commit
+
+```
 git push --set-upstream origin feature/[name-of-feature-branch]
 ```
 
@@ -47,4 +57,6 @@ Navigate to the Branches tab on the Revercipe Github Main Page and delete your r
 **Update Log**
 
 Initial creation of log (Brent Deaver 09/24/20)
+
+Changed when we are supposed to commit initial changes before the merge with master. Files you've updated and files involving the resolved merge should be two separate commits (Brent Deaver 10/04/20)
 
