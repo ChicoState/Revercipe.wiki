@@ -33,7 +33,7 @@ Add all files and commit, then get the latest code from the repo and merge into 
 If there are files to commit 
 
 ```
-git add -u
+git add -A
 git commit -m "Commit message"
 git push --set-upstream origin feature/[name-of-feature-branch]
 ```
